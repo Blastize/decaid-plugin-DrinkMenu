@@ -1,0 +1,18 @@
+{
+  "id": "drink-menu",
+  "author": "Blastize",
+  "name": "Drink Menu",
+  "description": "Espresso drinks as layered cups: what goes in, how much, in which order and how it is made. Star them, hide them, build your own, pin one to the home screen, and keep a diary of what you made. Only shows drinks: it never asks for the machine, your shots, beans or profiles.",
+  "version": "0.4.0",
+  "apiVersion": 1,
+  "permissions": ["api", "pluginStorage"],
+  "settings": {},
+  "api": [
+    { "id": "ui", "type": "http", "data": {} },
+    { "id": "state", "type": "http", "data": {} },
+    { "id": "change", "type": "http", "data": {} },
+    { "id": "drinks", "type": "http", "data": {} },
+    { "id": "pinned", "type": "http", "data": {} },
+    { "id": "diary", "type": "http", "data": {} }
+  ]
+}

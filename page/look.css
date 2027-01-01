@@ -1,0 +1,15 @@
+/* THE LOOK, all of it in this one file: colours and glass (how the glass of the cups looks in each: LOOK in cups.js). Glass was chosen on 2026-12-30; brown stays here and works:
+     glass   Lumen's teal glass, dark or light as Lumen asks for it (?look=)
+     brown   the warm brown of the old Drink Menu, always dark
+   The word after --house decides. For a try the address may say it: ?house=brown */
+:root{--house:glass}
+
+:root,[data-look=dark]{color-scheme:dark;--ink1:#edf7f7;--ink2:#d8e8e8;--ink3:#b0c3c3;--acc:#3ff6fb;--accInk:#050d0f;--fill:rgba(255,255,255,.085);--fill2:rgba(255,255,255,.15);--line:rgba(255,255,255,.14);--well:rgba(0,0,0,.26);--wash:rgba(63,246,251,.15);--warn:#e8b34c;--danger:#ff8a80;--solid:#07272b;--topbar:#0d4c4f;--toast:#edf7f7;--toastInk:#0a2226;--veil:rgba(2,14,17,.62);--lifted:#12474c;
+  --room:linear-gradient(#0d4f52 0,#07393c 24%,#062730 48%,#101a30 68%,#2e1b38 84%,#6d3440 95%,#a5553f 100%);--glow1:rgba(34,131,141,.55);--glow2:rgba(201,77,66,.5);--glow3:rgba(249,170,83,.32);
+  --glass:linear-gradient(rgba(3,30,32,.80),rgba(5,20,26,.80) 60%,rgba(20,15,28,.80));--rim:linear-gradient(#2a8d95,#265a68 45%,#6c4a6d 78%,#c07a68);--board:var(--glass);--boardRim:var(--rim);--tile:var(--fill);--tileLine:transparent;--badge:rgba(0,0,0,.34);--badgeInk:var(--ink1);}
+[data-look=light]{color-scheme:light;--ink1:#142025;--ink2:#38444a;--ink3:#4a565c;--acc:#075a6b;--accInk:#fff;--fill:rgba(255,255,255,.72);--fill2:#fff;--line:rgba(47,61,68,.18);--well:rgba(66,89,100,.09);--wash:rgba(9,100,119,.13);--warn:#7a4b00;--danger:#962219;--solid:#f3f9fb;--topbar:#e0f1fa;--toast:#142025;--toastInk:#fff;--veil:rgba(40,60,70,.42);--lifted:#fff;
+  --room:linear-gradient(#e3f3fb 0,#cfe6f1 45%,#d6d9ec 72%,#f0cfc8 92%,#fcbd8e 100%);--glow1:rgba(151,193,219,.7);--glow2:rgba(252,181,161,.7);--glow3:rgba(252,189,142,.6);
+  --glass:linear-gradient(rgba(247,252,254,.80),rgba(247,250,252,.80));--rim:linear-gradient(#fff,#b9cdd8 60%,#e6b9a6);--badge:rgba(66,89,100,.13);}
+[data-look=brown]{--ink1:#f4ede3;--ink2:#dccdbb;--ink3:#c9b8a5;--acc:#e6c58c;--accInk:#2b1a0f;--fill:rgba(255,255,255,.075);--fill2:rgba(255,255,255,.14);--line:rgba(255,255,255,.12);--well:rgba(0,0,0,.30);--wash:rgba(230,197,140,.17);--warn:#e8b34c;--danger:#ff9a86;--solid:#2a201b;--topbar:#31231c;--toast:#f4ede3;--toastInk:#2b1a0f;--veil:rgba(12,8,6,.66);--lifted:#4a382e;
+  --room:radial-gradient(120% 90% at 18% -5%,#3b2b22 0,#1c1512 48%,#100c0a 100%);--glow1:transparent;--glow2:transparent;--glow3:transparent;
+  --glass:linear-gradient(165deg,rgba(255,255,255,.12),rgba(255,255,255,.05));--rim:linear-gradient(rgba(255,255,255,.10),rgba(255,255,255,.10));--board:none;--boardRim:none;--tile:linear-gradient(165deg,rgba(255,255,255,.14),rgba(255,255,255,.06));--tileLine:rgba(255,255,255,.10);--badge:rgba(0,0,0,.38);--badgeInk:#e6c58c;}
